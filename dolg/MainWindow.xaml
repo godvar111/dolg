@@ -1,0 +1,24 @@
+﻿<Window x:Class="dolg.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:dolg"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBlock FontSize="30"  HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" Text="Конвернтор длин" VerticalAlignment="Top" Width="265" FontWeight="Bold" Height="49"/>
+        <TextBox  x:Name="BBOD"  FontSize="20" HorizontalAlignment="Left" Margin="199,91,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="188" Height="32" IsEnabled="True"/>
+        <TextBlock FontSize="20"  HorizontalAlignment="Left" Margin="10,168,0,0" TextWrapping="Wrap" Text="Из:" VerticalAlignment="Top" Width="42" FontWeight="Bold" Height="49"/>
+        <TextBlock FontSize="20"  HorizontalAlignment="Left" Margin="199,168,0,0" TextWrapping="Wrap" Text="В" VerticalAlignment="Top" Width="265" FontWeight="Bold" Height="49"/>
+        <TextBlock FontSize="20"  HorizontalAlignment="Left" Margin="10,91,0,0" TextWrapping="Wrap" Text="Введите значение:" VerticalAlignment="Top" Width="189" FontWeight="Bold" Height="49"/>
+        <ComboBox x:Name="iz"  HorizontalAlignment="Left" Margin="57,174,0,0" VerticalAlignment="Top" Width="120"/>
+        <ComboBox x:Name="BB" HorizontalAlignment="Left" Margin="222,174,0,0" VerticalAlignment="Top" Width="120"/>
+        <TextBlock x:Name="itog" FontSize="20"  HorizontalAlignment="Left" Margin="142,333,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="266" FontWeight="Bold" Height="49"/>
+        <TextBlock FontSize="20"  HorizontalAlignment="Left" Margin="28,333,0,0" TextWrapping="Wrap" Text="результат:" VerticalAlignment="Top" Width="114" FontWeight="Bold" Height="49"/>
+        <Button FontSize="20" Content="КОНВЕРТИРОВАТЬ" HorizontalAlignment="Left" Margin="116,222,0,0" VerticalAlignment="Top" Height="74" Width="216" Click="Button_Click"/>
+        <RadioButton x:Name="velechini" Content="Велечины измерения" HorizontalAlignment="Left" Margin="32,140,0,0" VerticalAlignment="Top" IsChecked="True"/>
+        <RadioButton x:Name="massa" Content="масса" HorizontalAlignment="Left" Margin="222,140,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="pomen"  Content="поченять выбор" HorizontalAlignment="Left" Height="23" Margin="342,140,0,0" VerticalAlignment="Top" Width="77" Click="pomen_Click"/>
+    </Grid>
+</Window>
